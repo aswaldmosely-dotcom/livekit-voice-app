@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LiveChat</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      margin-top: 50px;
+      direction: rtl;
+    }
+    input, button {
+      margin: 5px;
+      padding: 6px 10px;
+      font-size: 15px;
+    }
+    #pitchSlider {
+      width: 250px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h2>🎧 غرفة محادثة مباشرة</h2>
+
+  <input id="name" type="text" placeholder="اسمك" />
+  <input id="room" type="text" placeholder="اسم الغرفة" />
+  <button id="join">انضم للمكالمة</button>
+
+  <div style="margin-top: 25px;">
+    <label for="pitchSlider">
+      🔊 عمق الصوت (0.5 = أعمق / 1.0 = طبيعي):
+    </label><br />
+    <input id="pitchSlider" type="range" min="50" max="110" value="85" />
+    <span id="pitchValue">0.85</span>
+  </div>
+<script src="https://cdn.jsdelivr.net/npm/tone@14.8.49/build/Tone.min.js"></script>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

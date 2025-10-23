@@ -1,0 +1,17 @@
+{
+  "name": "livekit-male30s",
+  "version": "1.0.0",
+  "description": "LiveKit audio-only meeting with client-side male-30s pitch modifier",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "livekit-server-sdk": "^2.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
